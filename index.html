@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="head">
+        <a href="#" class="logo">Portfolio</a>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero_txt">
+            <h1>Hi, I'm Isaac 👋 <br> <span id="typing"></span></h1>
+            <p>I build modern, responsive websites and web apps using HTML, CSS, JavaScript and PHP.</p>
+
+            <img src="images/passport.jpg" alt="profile-img" class="profile">
+        </div>
+    </section>
+
+    <section class="about1" id="about">
+        <div class="about">
+        <h2>About Me</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam auctor, nisl eget ultricies tincidunt, nunc nisl aliquam nisl, eget ultricies nisl nunc eget nisl.</p>
+        </div>
+    </section>
+
+
+    <section class="projects" id="projects">
+        <h2 id="pro">Projects</h2>
+        <div class="project-list">
+            <div class="project-item">
+                <h3>Bank Management System</h3>
+                <p>Built using PHP & MySQL. Users can create accounts, deposit and withdraw money.</p>
+
+            </div>
+            <div class="project-item">
+                
+                <h3>ATM Simulator (Python)</h3>
+                <p>Console app that simulates real ATM operations.</p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+        <form action="#">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2023 My Portfolio. All rights reserved.</p>
+        </footer>
+
+<script src="index.js"></script>       
+</body>
+</html>
